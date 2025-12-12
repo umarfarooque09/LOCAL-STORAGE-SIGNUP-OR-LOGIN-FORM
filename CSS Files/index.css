@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden;
+  background-image: url(../assets/images/images.jpeg);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.stars {
+  font-size: 30px;
+  color: white;
+  position: absolute;
+  animation: moveStars 4s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes moveStars {
+  0% {
+    transform: translateY(-2000px);
+    text-shadow:
+      0 0 5px gold,
+      0 0 10px gold,
+      0 0 15px goldenrod;
+    font-size: 30px;
+  }
+
+  100% {
+    transform: translateY(2000px);
+    text-shadow:
+      0 0 10px #ff8fa3,
+      0 0 20px #ff6d8a,
+      0 0 30px #ff4f70;
+    font-size: 40px;
+  }
+}
+
+.stars:nth-child(1) {
+  left: 10%;
+  animation-duration: 6s;
+}
+
+.stars:nth-child(2) {
+  left: 40%;
+  animation-duration: 7s;
+}
+
+.stars:nth-child(3) {
+  left: 70%;
+  animation-duration: 5.5s;
+}
+
+.stars:nth-child(4) {
+  left: 25%;
+  animation-duration: 8s;
+}
+
+.stars:nth-child(5) {
+  left: 85%;
+  animation-duration: 5s;
+}
+
+.stars:nth-child(6) {
+  left: 55%;
+  animation-duration: 4s;
+}
+
+.stars:nth-child(7) {
+  left: 15%;
+  animation-duration: 9s;
+}
+
+.stars:nth-child(8) {
+  left: 90%;
+  animation-duration: 7s;
+}
+
+
+.login-box {
+  width: 380px;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(50px);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+label {
+  color: #eee;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #dcdcdc;
+}
+
+.btn-primary {
+  margin-top: 15px;
+  background: rgba(88, 242, 191, 0.716);
+  border: none;
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.btn-primary:hover {
+  background: rgba(70, 247, 188, 0.848);
+}
+
+a {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  color: #ddd;
+}
+
+a:hover {
+  color: #fefdfd;
+}

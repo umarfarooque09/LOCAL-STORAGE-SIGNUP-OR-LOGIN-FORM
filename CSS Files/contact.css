@@ -1,0 +1,159 @@
+body {
+    background: url("../assets/images/images.jpeg") no-repeat center center/cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.navbar {
+    background: transparent !important;
+    backdrop-filter: blur(6px);
+}
+
+
+.first-link {
+    font-size: 3em !important;
+    padding: 0 !important;
+
+}
+
+.icon {
+    color: azure;
+    font-size: 3em;
+    margin-top: -10px;
+}
+
+.navbar-toggler {
+    margin-right: 20px !important;
+}
+
+.stars {
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    animation: moveStars 4s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes moveStars {
+    0% {
+        transform: translateY(-2000px);
+        text-shadow:
+            0 0 5px gold,
+            0 0 10px gold,
+            0 0 15px goldenrod;
+        font-size: 30px;
+    }
+
+    100% {
+        transform: translateY(2000px);
+        text-shadow:
+            0 0 10px #ff8fa3,
+            0 0 20px #ff6d8a,
+            0 0 30px #ff4f70;
+        font-size: 40px;
+    }
+}
+
+
+.stars:nth-child(1) {
+    left: 10%;
+    animation-duration: 6s;
+}
+
+.stars:nth-child(2) {
+    left: 40%;
+    animation-duration: 7s;
+}
+
+.stars:nth-child(3) {
+    left: 70%;
+    animation-duration: 5.5s;
+}
+
+.stars:nth-child(4) {
+    left: 25%;
+    animation-duration: 8s;
+}
+
+.stars:nth-child(5) {
+    left: 85%;
+    animation-duration: 5s;
+}
+
+.stars:nth-child(6) {
+    left: 55%;
+    animation-duration: 4s;
+}
+
+.stars:nth-child(7) {
+    left: 15%;
+    animation-duration: 9s;
+}
+
+.stars:nth-child(8) {
+    left: 90%;
+    animation-duration: 7s;
+}
+
+.contact-box {
+    background: transparent;
+    backdrop-filter: blur(60px);
+    padding: 30px;
+    margin-top: 100px;
+    border-radius: 15px;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    color: azure
+}
+
+
+a {
+    color: azure !important;
+    font-size: 1.1em !important;
+}
+
+button,
+.btn {
+    color: azure !important;
+    font-size: 1.1em !important;
+}
+
+@media screen and (max-width: 991px) {
+
+    button,
+    .btn {
+        margin-left: 0 !important;
+    }
+}
+
+
+@media screen and (max-width: 441px) {
+
+    .first-link {
+        font-size: 2em !important;
+    }
+
+    .icon {
+        font-size: 2em;
+        margin-top: -3px;
+    }
+}
+
+@media screen and (max-width: 332px) {
+
+    .first-link {
+        font-size: 1.5em !important;
+    }
+
+    .icon {
+        font-size: 1.5em;
+        margin-top: 0px;
+    }
+
+
+    .navbar-toggler {
+        margin-right: 10px !important;
+    }
+}
